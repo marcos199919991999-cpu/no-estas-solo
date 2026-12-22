@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>No estás solo · Guía de duelo para Uruguay</title>
+<meta name="claude:search" content="Landing de venta de un ebook en PDF sobre el duelo en Uruguay, pensada para el celular. Presenta el libro, una muestra gratuita, el pack de tres PDF a $590 UYU, líneas de ayuda y preguntas frecuentes. Estilo cálido, crema y verde oscuro, con tipografía serif.">
+<meta name="description" content="Una guía de duelo pensada para Uruguay: lo emocional, los primeros días y los trámites. Ebook en PDF para leer en el celular. Muestra gratis, sin registro.">
+<meta property="og:title" content="No estás solo · Guía de duelo para Uruguay">
+<meta property="og:description" content="Lo emocional, los primeros días y los trámites, para leer a tu ritmo. Muestra gratis sin registro.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img/og.jpg">
+<meta name="theme-color" content="#35503f">
+<style>
+:root{
+  --crema:#faf6ec; --crema2:#f1ebdc; --verde:#35503f; --verde2:#27402f; --terra:#8b4a2f;
+  --tinta:#26302a; --gris:#58605a; --linea:#ddd5c2; --blanco:#fffdf8;
+  --serif: "Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans: system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--crema);color:var(--tinta);font:18px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:640px;margin:0 auto;padding:0 22px}
+.wide{max-width:980px}
+h1,h2,h3{font-family:var(--serif);color:var(--verde);line-height:1.12;margin:0 0 .5em;font-weight:700;letter-spacing:-.01em}
+h1{font-size:clamp(2.2rem,9.5vw,3.6rem)}
+h2{font-size:clamp(1.75rem,7vw,2.5rem)}
+h3{font-size:1.2rem;font-family:var(--sans);letter-spacing:0;line-height:1.3}
+p{margin:0 0 1em}
+.eyebrow{font:700 .78rem/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--terra);margin:0 0 .9em}
+.lead{font-size:1.1rem;color:var(--tinta)}
+.muted{color:var(--gris)}
+.small{font-size:.92rem}
+
+/* botones */
+.btn{display:flex;align-items:center;justify-content:center;gap:.5em;min-height:54px;padding:14px 22px;border-radius:12px;border:2px solid var(--verde);font:700 1.02rem/1.2 var(--sans);text-decoration:none;text-align:center;cursor:pointer;width:100%}
+.btn-p{background:var(--verde);color:#fff}
+.btn-p:hover,.btn-p:focus-visible{background:var(--verde2)}
+.btn-s{background:transparent;color:var(--verde)}
+.btn-s:hover{background:rgba(53,80,63,.07)}
+.btn-w{background:#fff;color:var(--verde);border-color:#fff}
+:focus-visible{outline:3px solid var(--terra);outline-offset:3px}
+.stack{display:grid;gap:12px}
+
+/* encabezado */
+header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 22px;max-width:980px;margin:0 auto}
+.logo{font:700 1.35rem/1 var(--serif);color:var(--verde);text-decoration:none}
+.logo i{color:var(--terra);font-style:normal}
+.helplink{font:600 .88rem/1.2 var(--sans);color:var(--gris);text-decoration:underline;text-underline-offset:3px;padding:12px 0}
+
+/* hero */
+.hero{padding:22px 0 8px}
+.hero .stack{margin:22px 0 14px}
+.hero-meta{font-size:.92rem;color:var(--gris);margin:0}
+.hero-fig{display:flex;gap:18px;align-items:center;margin-top:30px;padding:18px;background:var(--crema2);border-radius:16px}
+.hero-fig img{width:112px;border-radius:6px;box-shadow:0 10px 24px rgba(38,48,42,.22);flex:none}
+.hero-fig ul{list-style:none;margin:0;padding:0;font-size:.98rem}
+.hero-fig li{padding:3px 0}
+.hero-fig li::before{content:"";display:inline-block;width:14px;height:2px;background:var(--terra);vertical-align:middle;margin-right:10px}
+
+section{padding:56px 0}
+.alt{background:var(--crema2)}
+
+/* contenido */
+.items{list-style:none;margin:26px 0 0;padding:0}
+.items li{padding:18px 0;border-top:1px solid var(--linea)}
+.items li:last-child{border-bottom:1px solid var(--linea)}
+.items h3{margin:0 0 .2em}
+.items p{margin:0;color:var(--gris);font-size:1rem}
+.mock{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 22px 18px;margin:30px -22px 0;-webkit-overflow-scrolling:touch}
+.mock figure{flex:0 0 68%;max-width:260px;margin:0;scroll-snap-align:center}
+.mock img{border-radius:6px;box-shadow:0 8px 22px rgba(38,48,42,.2);border:1px solid var(--linea)}
+.mock figcaption{font-size:.85rem;color:var(--gris);margin-top:10px;text-align:center}
+
+/* muestra */
+.cita{border-left:3px solid var(--terra);padding:2px 0 2px 18px;margin:24px 0;font:600 1.3rem/1.4 var(--serif);color:var(--verde)}
+.cita2{font:600 1.05rem/1.5 var(--serif);color:var(--tinta);background:var(--blanco);border:1px solid var(--linea);border-radius:12px;padding:16px 18px;margin:0 0 22px}
+.cita2 small{display:block;font:400 .85rem var(--sans);color:var(--gris);margin-top:6px}
+
+/* autor */
+.autor{background:var(--blanco);border:1px solid var(--linea);border-radius:16px;padding:22px}
+.autor h3{font-family:var(--serif);font-size:1.5rem;color:var(--verde);margin-bottom:.4em}
+
+/* pack */
+.pack{background:var(--verde);color:#fff;border-radius:20px;padding:28px 22px}
+.pack h2{color:#fff;margin-bottom:.2em}
+.precio{font:700 4rem/1 var(--serif);margin:14px 0 4px}
+.precio span{font:600 1.05rem var(--sans);margin-left:6px;opacity:.9}
+.pack .sub{opacity:.92;margin:0 0 20px;font-size:1rem}
+.files{list-style:none;margin:0 0 24px;padding:0;border-top:1px solid rgba(255,255,255,.25)}
+.files li{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.25);font-size:1rem;line-height:1.45}
+.files b{display:block;font-size:1.05rem}
+.files em{font-style:normal;opacity:.85;font-size:.92rem}
+.pack .fine{font-size:.9rem;opacity:.9;margin:14px 0 0}
+.pack .fine a{color:#fff}
+
+/* ayuda */
+.ayuda{background:#e8ece4;border-left:4px solid var(--verde);border-radius:12px;padding:22px}
+.ayuda h2{font-size:1.5rem;margin-bottom:.4em}
+.ayuda .lines{display:grid;gap:10px;margin:16px 0}
+.tel{flex-wrap:wrap;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;padding:10px 16px;background:#fff;border:2px solid var(--verde);border-radius:12px;text-decoration:none;font-weight:700;color:var(--verde)}
+.tel b{white-space:nowrap}.tel span{white-space:nowrap;font-weight:400;font-size:.88rem;color:var(--gris);text-align:right}
+
+/* faq */
+details{border-top:1px solid var(--linea)}
+details:last-of-type{border-bottom:1px solid var(--linea)}
+summary{list-style:none;cursor:pointer;min-height:58px;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 0;font-weight:700;color:var(--verde)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--terra);flex:none;line-height:1}
+details[open] summary::after{content:"–"}
+details p{color:var(--gris);padding-right:8px;font-size:1.02rem}
+
+/* cierre y pie */
+.cierre{text-align:center;padding:60px 0}
+.cierre h2{margin-bottom:.3em}
+footer{padding:34px 0 110px;border-top:1px solid var(--linea);font-size:.92rem;color:var(--gris)}
+footer p{margin:0 0 .8em}
+footer a{color:var(--verde)}
+
+/* barra de compra */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(250,246,236,.97);border-top:1px solid var(--linea);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none}
+.sticky.on{display:block}
+.sticky .in{max-width:640px;margin:0 auto;display:flex;align-items:center;gap:14px}
+.sticky .p{font:700 1.05rem/1.2 var(--serif);color:var(--verde);white-space:nowrap}
+.sticky .p small{display:block;font:400 .78rem var(--sans);color:var(--gris)}
+.sticky .btn{min-height:48px;padding:10px 14px;flex:1}
+
+@media(min-width:760px){
+  body{font-size:19px}
+  .hero{padding:44px 0 20px}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;max-width:980px}
+  .hero-fig{flex-direction:column;align-items:stretch;margin:0;padding:26px}
+  .hero-fig img{width:220px;margin:0 auto}
+  .stack.row{grid-template-columns:1fr 1fr}
+  .mock{justify-content:center;overflow:visible}
+  .mock figure{flex:1}
+  .sticky{display:none!important}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="logo" href="#top">No estás solo<i>.</i></a>
+  <a class="helplink" href="#ayuda">¿Necesitás ayuda ahora?</a>
+</header>
+
+<main id="top">
+
+<!-- PORTADA -->
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Guía de duelo para Uruguay · Ebook + 2 complementos</p>
+      <h1>Hay días en los que una página alcanza.</h1>
+      <p class="lead">Un libro sobre el duelo en Uruguay: lo emocional, los primeros días y los trámites. Para quien perdió a alguien, se está despidiendo o acompaña a otra persona.</p>
+      <div class="stack row">
+        <a class="btn btn-p" href="muestra-gratis.pdf" data-ev="muestra-hero">Leer los primeros capítulos gratis</a>
+        <a class="btn btn-s" href="#pack" data-ev="ver-pack-hero">Ver el pack · $590 UYU</a>
+      </div>
+      <p class="hero-meta">Por Agustín Fernández · PDF para el celular · Muestra sin registro</p>
+    </div>
+    <div class="hero-fig">
+      <img src="img/portada.jpg" width="320" height="480" alt="Tapa del libro No estás solo: Manual para sobrellevar el duelo en Uruguay">
+      <ul>
+        <li>198 páginas para leer a tu ritmo</li>
+        <li>3 PDF · pago único</li>
+        <li>Trámites de Uruguay</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<!-- CONTENIDO -->
+<section id="libro">
+  <div class="wrap">
+    <p class="eyebrow">Qué vas a encontrar adentro</p>
+    <h2>No hay una única manera de recorrer un duelo.</h2>
+    <p class="lead">Elegí el momento que estés viviendo. Podés leer un capítulo, saltear otro y volver cuando lo necesites.</p>
+    <ul class="items">
+      <li><h3>Antes de una pérdida</h3><p>Conversaciones, cuidados, despedidas y recuerdos. Sin convertir los días que quedan en obligaciones.</p></li>
+      <li><h3>Los primeros días</h3><p>Qué hacer primero, a quién avisar, cómo repartir las tareas y qué puede esperar.</p></li>
+      <li><h3>Licencias, subsidios y trámites</h3><p>Licencia por duelo, subsidio por gastos fúnebres del BPS, bancos, seguros y herencia: por dónde empezar.</p></li>
+      <li><h3>Semanas, meses o años después</h3><p>Culpa, enojo, vacío, rutinas y aniversarios, con relatos y herramientas para convivir con los recuerdos.</p></li>
+      <li><h3>Para acompañar a otros</h3><p>Qué decir, qué evitar y cómo estar presente sin que la otra persona se sienta una carga.</p></li>
+      <li><h3>Cuaderno personal</h3><p>Hojas para escribir, hacer pausas y organizar lo que necesitás. Todo es opcional.</p></li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <div class="mock" aria-label="Páginas del libro">
+      <figure><img src="img/p-indice.jpg" width="560" height="794" loading="lazy" alt="Página Elegí por dónde empezar, con cuatro caminos"><figcaption>Elegís por dónde empezar</figcaption></figure>
+      <figure><img src="img/p-capitulo.jpg" width="560" height="794" loading="lazy" alt="Calendario de trámites y vencimientos de la guía rápida"><figcaption>Guía rápida: calendario de trámites</figcaption></figure>
+      <figure><img src="img/p-pausa.jpg" width="560" height="794" loading="lazy" alt="Hoja Mapa de personas del cuaderno de acompañamiento"><figcaption>Cuaderno: hojas para escribir, si querés</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- MUESTRA -->
+<section class="alt" id="muestra">
+  <div class="wrap">
+    <p class="eyebrow">Leé antes de decidir</p>
+    <h2>Empezá con tres capítulos gratis.</h2>
+    <blockquote class="cita" style="margin-left:0">Quizás no sabés qué sentir. Quizás no sabés qué hacer primero. Y puede que hoy no tengas fuerzas ni para leer un capítulo entero.</blockquote>
+    <p class="cita2">«Repartí tareas: quién busca los papeles, quién recibe a las visitas, quién cuida a los chicos, quién cocina.»<small>Fragmento del ebook completo · Los primeros días</small></p>
+    <p>La muestra son 11 páginas: tres capítulos de la edición completa y una tarjeta práctica. No necesitás registrarte ni dejar tus datos.</p>
+    <a class="btn btn-p" href="muestra-gratis.pdf" data-ev="muestra-seccion">Abrir los capítulos gratis (PDF)</a>
+  </div>
+</section>
+
+<!-- AUTOR -->
+<section id="autor">
+  <div class="wrap">
+    <p class="eyebrow">Quién lo escribió y cómo se hizo</p>
+    <div class="autor">
+      <h3>Agustín Fernández</h3>
+      <p>El texto se elaboró con asistencia de Claude, las ilustraciones con Gemini y ChatGPT participó en la revisión editorial. Los relatos son ficticios, salvo el del capítulo 49, adaptado de un artículo publicado y atribuido en el libro.</p>
+      <p>Es una guía de orientación general: no fue revisada por un psicólogo ni por un abogado, y no reemplaza esa atención. Los datos de trámites son de diciembre de 2026; algunos montos cambian cada año, por eso conviene confirmarlos en el organismo.</p>
+      <p class="small muted" style="margin:0">Consultas: <a href="mailto:Balanzen2@gmail.com">Balanzen2@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- PACK -->
+<section id="pack" style="padding-top:0">
+  <div class="wrap">
+    <p class="eyebrow">La edición digital completa</p>
+    <h2>Un libro. Tres archivos para tener a mano.</h2>
+    <p class="muted">Cada archivo es un PDF independiente. Las hojas prácticas se pueden imprimir.</p>
+    <div class="pack">
+      <h2>Pack digital completo</h2>
+      <div class="precio">$590<span>UYU</span></div>
+      <p class="sub">Pago único, sin suscripción · 3 PDF</p>
+      <ul class="files">
+        <li><b>No estás solo.</b>El libro principal: 198 páginas y 57 capítulos, con índice interactivo, relatos y orientación emocional y práctica.</li>
+        <li><b>Cuaderno de acompañamiento</b>14 páginas · Preguntas, pausas, un plan flexible y hojas para usar cuando quieras.</li>
+        <li><b>Guía rápida de trámites</b>9 páginas · Primeras gestiones, documentos, vencimientos y enlaces a organismos oficiales.</li>
+      </ul>
+      <a class="btn btn-w" id="buy" href="#" data-ev="comprar">Comprar el pack · $590 UYU</a>
+      <p class="fine" id="buynote">Pagás en Mercado Pago. Esta página no pide datos de tarjeta. Después del pago te enviamos los tres PDF al correo. Si no los recibís, escribinos a <a href="mailto:Balanzen2@gmail.com">Balanzen2@gmail.com</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AYUDA -->
+<section style="padding-top:0" id="ayuda">
+  <div class="wrap">
+    <div class="ayuda">
+      <h2>Si necesitás ayuda ahora</h2>
+      <p>Si hoy estás muy mal o pensás en hacerte daño, no esperes a leer: hablá con alguien.</p>
+      <div class="lines">
+        <a class="tel" href="tel:08000767"><b>Línea Vida: 0800 0767</b><span>gratis, 24 h</span></a>
+        <a class="tel" href="tel:*0767"><b>Desde celular: *0767</b><span>gratis, 24 h</span></a>
+        <a class="tel" href="tel:08001920"><b>Apoyo emocional: 0800 1920</b><span>gratis</span></a>
+      </div>
+      <p class="small" style="margin:0">Si hay peligro inmediato, llamá al <a href="tel:911"><b>911</b></a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="alt" id="preguntas">
+  <div class="wrap">
+    <p class="eyebrow">Antes de comprar</p>
+    <h2>Preguntas frecuentes.</h2>
+    <p class="muted">Lo que conviene saber antes de comprar.</p>
+    <details open><summary>¿Es un libro digital o físico?</summary><p>Es digital, en PDF. Está pensado para leer desde el celular, aunque también lo podés abrir en una computadora o tablet. Las hojas prácticas se pueden imprimir.</p></details>
+    <details><summary>¿Cómo lo recibo?</summary><p>Después de confirmado el pago te enviamos los tres PDF al correo que uses en Mercado Pago. Si no los recibís, revisá el correo no deseado o escribinos a Balanzen2@gmail.com.</p></details>
+    <details><summary>¿Cómo se paga?</summary><p>En el checkout de Mercado Pago, con los medios que ofrezca en ese momento. Esta página no solicita números de tarjeta, contraseñas ni datos de salud.</p></details>
+    <details><summary>¿Tengo que leerlo de principio a fin?</summary><p>No. Tiene un índice interactivo para empezar por el tema que necesites. Los ejercicios son opcionales.</p></details>
+    <details><summary>¿Puedo usarlo para acompañar a otra persona?</summary><p>Sí. Incluye una parte dedicada a familiares, amistades y cuidadores.</p></details>
+    <details><summary>¿Los trámites aplican a cualquier país?</summary><p>No: la información administrativa es de Uruguay, con referencias consultadas en diciembre de 2026. Confirmá requisitos y plazos con el organismo antes de actuar.</p></details>
+    <details><summary>¿Está actualizado?</summary><p>El material incluye datos de diciembre de 2026. Algunos importes y requisitos pueden cambiar, por ejemplo los del BPS, que se ajustan cada año. Consultá siempre la información vigente en los organismos oficiales.</p></details>
+    <details><summary>¿Los relatos son reales?</summary><p>No. Son ficticios, salvo el del capítulo 49, adaptado de un artículo publicado y atribuido en el libro.</p></details>
+    <details><summary>¿Puedo pedir la devolución?</summary><p>Todavía estamos definiendo la política de devolución y la publicaremos acá antes de habilitar la compra.</p></details>
+    <details><summary>¿Reemplaza la atención de un profesional?</summary><p>No. Ofrece orientación general y no sustituye atención psicológica, médica, jurídica, notarial ni tributaria.</p></details>
+    <details><summary>¿Se usó inteligencia artificial?</summary><p>Sí: Claude para el texto, Gemini para las ilustraciones y ChatGPT en la revisión editorial. Lo decimos de entrada para que lo sepas antes de decidir.</p></details>
+  </div>
+</section>
+
+<!-- CIERRE -->
+<div class="cierre">
+  <div class="wrap">
+    <h2>No tenés que leerlo todo hoy.</h2>
+    <p class="lead">Podés empezar por una sola página.</p>
+    <a class="btn btn-p" href="muestra-gratis.pdf" data-ev="muestra-cierre">Leer la muestra gratuita</a>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a class="logo" href="#top">No estás solo<i>.</i></a></p>
+    <p>Agustín Fernández · Uruguay · Edición diciembre de 2026<br>Contacto: <a href="mailto:Balanzen2@gmail.com">Balanzen2@gmail.com</a></p>
+    <p>Texto e ilustraciones preparados con asistencia de inteligencia artificial.</p>
+    <p>Orientación general. No sustituye atención profesional. Si hay peligro inmediato, llamá al 911. Línea Vida: 0800 0767 o *0767.</p>
+  </div>
+</footer>
+
+<div class="sticky" id="sticky" aria-label="Comprar">
+  <div class="in">
+    <div class="p">$590 UYU<small>Pack completo · 3 PDF</small></div>
+    <a class="btn btn-p" id="buy2" href="#pack" data-ev="comprar-sticky">Comprar</a>
+  </div>
+</div>
+
+<script>
+/* ==== CONFIGURACIÓN ====
+   Pegá acá el link de pago de Mercado Pago (https://...).
+   Mientras esté vacío, el botón de compra abre un correo para pedir el pack. */
+var BUY_URL = "";
+var CONTACT = "Balanzen2@gmail.com";
+
+(function(){
+  var b1=document.getElementById('buy'), b2=document.getElementById('buy2'), note=document.getElementById('buynote');
+  if(BUY_URL){
+    b1.href=BUY_URL; b1.rel="noopener";
+    b2.href=BUY_URL; b2.rel="noopener";
+  }else{
+    var m="mailto:"+CONTACT+"?subject="+encodeURIComponent("Quiero el pack No estás solo")+"&body="+encodeURIComponent("Hola, quiero comprar el pack digital No estás solo ($590 UYU). Mi nombre es: ");
+    b1.href=m; b1.textContent="Pedir el pack · $590 UYU";
+    b2.href=m; b2.textContent="Pedir";
+    note.innerHTML='Escribinos y te enviamos el link de pago de Mercado Pago. Esta página no pide datos de tarjeta. Consultas: <a href="mailto:'+CONTACT+'">'+CONTACT+'</a>.';
+  }
+  /* barra fija: aparece pasada la portada y se oculta sobre el pack y la ayuda */
+  var st=document.getElementById('sticky'), hero=document.querySelector('.hero'),
+      pack=document.getElementById('pack'), ayuda=document.getElementById('ayuda');
+  var vis={pack:false,ayuda:false,hero:true};
+  function upd(){ st.classList.toggle('on', !vis.hero && !vis.pack && !vis.ayuda); }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      var k=e.target===hero?'hero':e.target===pack?'pack':'ayuda'; vis[k]=e.isIntersecting; }); upd();});
+    io.observe(hero); io.observe(pack); io.observe(ayuda);
+  }
+})();
+</script>
+</body>
+</html>
