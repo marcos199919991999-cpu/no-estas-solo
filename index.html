@@ -9,7 +9,9 @@
 <meta property="og:title" content="No estás solo · Guía de duelo para Uruguay">
 <meta property="og:description" content="Lo emocional, los primeros días y los trámites, para leer a tu ritmo. Muestra gratis sin registro.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="img/og.jpg">
+<meta property="og:image" content="https://marcos199919991999-cpu.github.io/no-estas-solo/img/og.jpg">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:url" content="https://marcos199919991999-cpu.github.io/no-estas-solo/">
 <meta name="theme-color" content="#35503f">
 <style>
 :root{
@@ -46,6 +48,8 @@ p{margin:0 0 1em}
 :focus-visible{outline:3px solid var(--terra);outline-offset:3px}
 .stack{display:grid;gap:12px}
 
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:12px 16px;z-index:50}.skip:focus{left:8px;top:8px}
+.pasos{list-style:none;counter-reset:p;margin:0 0 22px;padding:0}.pasos li{counter-increment:p;position:relative;padding:12px 0 12px 44px;border-top:1px solid rgba(255,255,255,.25);font-size:1rem;line-height:1.45}.pasos li::before{content:counter(p);position:absolute;left:0;top:12px;width:30px;height:30px;border-radius:50%;background:#fff;color:var(--verde);font:700 1rem/30px var(--serif);text-align:center}
 /* encabezado */
 header.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 22px;max-width:980px;margin:0 auto}
 .logo{font:700 1.35rem/1 var(--serif);color:var(--verde);text-decoration:none}
@@ -143,6 +147,7 @@ footer a{color:var(--verde)}
 </style>
 </head>
 <body>
+<a class="skip" href="#libro">Ir al contenido</a>
 
 <header class="top">
   <a class="logo" href="#top">No estás solo<i>.</i></a>
@@ -176,7 +181,7 @@ footer a{color:var(--verde)}
 </div>
 
 <!-- CONTENIDO -->
-<section id="libro">
+<section id="libro" tabindex="-1">
   <div class="wrap">
     <p class="eyebrow">Qué vas a encontrar adentro</p>
     <h2>No hay una única manera de recorrer un duelo.</h2>
@@ -239,6 +244,7 @@ footer a{color:var(--verde)}
         <li><b>Cuaderno de acompañamiento</b>14 páginas · Preguntas, pausas, un plan flexible y hojas para usar cuando quieras.</li>
         <li><b>Guía rápida de trámites</b>9 páginas · Primeras gestiones, documentos, vencimientos y enlaces a organismos oficiales.</li>
       </ul>
+      <ol class="pasos"><li>Pagás con Mercado Pago, sin cuenta ni registro en esta página.</li><li>Te enviamos los 3 PDF al correo que uses para pagar.</li><li>Los abrís en el celular y empezás por donde quieras.</li></ol>
       <a class="btn btn-w" id="buy" href="#" data-ev="comprar">Comprar el pack · $590 UYU</a>
       <p class="fine" id="buynote">Pagás en Mercado Pago. Esta página no pide datos de tarjeta. Después del pago te enviamos los tres PDF al correo. Si no los recibís, escribinos a <a href="mailto:Balanzen2@gmail.com">Balanzen2@gmail.com</a>.</p>
     </div>
